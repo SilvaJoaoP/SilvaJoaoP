@@ -1,11 +1,12 @@
+
 <div align="center">
 
 # João Silva
 
-### Back-End Web Developer • Systems Analysis Student
+### Back-End Developer • Internet Systems Student
 
 <p>
-  Building digital solutions to streamline bureaucratic processes.
+  Back-End development with PHP, Laravel, and MySQL.
 </p>
 
 </div>
@@ -14,13 +15,13 @@
 
 # 👨‍💻 About Me
 
-I'm a Back-End focused web developer currently pursuing a degree in **Internet Systems** at IFPE, with a technical background in **Computer Maintenance and Support**.
+I'm an Internet Systems student at IFPE, nearing graduation, with a technical background in Computer Maintenance and IT Support.
 
-My journey started in IT infrastructure and gradually evolved into web development, focusing on scalable systems, organized architecture, and process-oriented solutions.
+My journey in technology started with IT infrastructure and technical support and gradually moved toward web development, where I currently focus on Back-End development.
 
-I also bring strong administrative experience, which gave me a broader perspective on workflows, documentation, and business needs — skills that directly influence how I structure databases, design systems, and write maintainable code.
+I work primarily with PHP, Laravel, and MySQL, alongside JavaScript and React. I also have professional experience in software implementation, user training, technical support, and equipment configuration.
 
-My main goal is to use technology to simplify bureaucratic processes and solve real-world problems.
+I'm currently involved in the development of SRE (Sistema de Requerimento Estudantil), an IFPE extension project focused on digitizing and centralizing academic request processes.
 
 ---
 
@@ -66,59 +67,37 @@ My main goal is to use technology to simplify bureaucratic processes and solve r
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="VS Code" />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=figma" height="40" alt="Figma" />
-  <img width="12" />
   <img src="https://skillicons.dev/icons?i=linux" height="40" alt="Linux" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=docker" height="40" alt="Docker" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=kubernetes" height="40" alt="Kubernetes" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=githubactions" height="40" alt="GitHub Actions" />
 </div>
 
 ---
 
-# 🧩 Featured Projects
+# 🧩 Featured Project
 
-## 📌 SRE — Sistema de Requerimento do Estudante
-### Academic Extension Project • IFPE
+## SRE — Sistema de Requerimento Estudantil
+### IFPE • Academic Extension Project
 
-Web platform developed to digitize and streamline internal academic processes at IFPE.
+Web application being developed as part of an IFPE extension project, focused on digitizing and centralizing academic request processes.
 
-Acting both as developer and project coordinator, I'm responsible for requirements gathering, process mapping, architecture planning, database structuring, feature development, and development workflow monitoring throughout the project lifecycle.
+I contribute to project management and application development, including requirements gathering, process mapping, feature development, and development progress tracking.
 
-The project focuses on reducing bureaucracy, improving request traceability, and modernizing internal academic workflows.
+The project aims to centralize academic requests and provide visibility into their status and history.
 
-### Technologies
-`Laravel` • `PHP` • `JavaScript` • `TailwindCSS` • `MySQL`
+**Technologies**
 
-### Repository
-🔗 https://github.com/Timeless-inc/Quebec
+`PHP` • `Laravel` • `JavaScript` • `Tailwind CSS` • `MySQL`
 
-📅 07/2024 — Present
+**Repository**
 
----
+[Timeless-inc/Quebec](https://github.com/Timeless-inc/Quebec)
 
-## 📌 Fokkos
-### Final Graduation Project (TCC)
-
-Platform designed to securely connect professional photographers with potential clients through a centralized system.
-
-Focused on scalability, organization, and user experience.
-
-### Technologies
-`TypeScript` • `JavaScript` • `PostgreSQL`
-
-### Repository
-🔗 https://github.com/charliecombr/Photofy
-
----
-
-# 🧠 Strengths
-
-### 🔍 Systemic & Analytical Thinking
-Ability to understand projects as a whole — from infrastructure and databases to user experience.
-
-### 🛠️ Problem Solving
-Focused and detail-oriented profile when debugging applications and optimizing processes.
-
-### 🤝 Communication & Teamwork
-Comfortable collaborating with stakeholders, documenting processes, and working within development teams.
+*Jul 2024 — Present*
 
 ---
 
@@ -127,20 +106,6 @@ Comfortable collaborating with stakeholders, documenting processes, and working 
 <div align="left">
 
 - 📧 Email: **joaopedro.s.dev@gmail.com**
-- 💼 LinkedIn: **www.linkedin.com/in/silvajoaop**
-- 🐙 GitHub: https://github.com/SilvaJoaoP
-
-</div>
-
----
-
-# 🐍 Contributions
-
-<div align="center">
-
-  <img
-    src="https://github.com/SilvaJoaoP/SilvaJoaoP/blob/output/github-contribution-grid-snake-dark.svg"
-    alt="GitHub Contribution Snake"
-  />
+- 💼 LinkedIn: [linkedin.com/in/silvajoaop](https://www.linkedin.com/in/silvajoaop)
 
 </div>
